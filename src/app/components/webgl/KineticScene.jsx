@@ -58,7 +58,6 @@ export function KineticScene({
     displayObjects: [],   // { group, update, dispose }
     marqueeObjects: [],   // { mesh,  update, dispose }
     animId: null,
-    clock: new THREE.Clock(),
   });
 
   // Keep callback ref fresh without recreating effects
@@ -141,9 +140,12 @@ export function KineticScene({
     window.addEventListener('resize', onResize);
 
     // Render loop
+    const timer = new THREE.Timer();
+    timer.connect(document);
     const loop = () => {
       s.animId = requestAnimationFrame(loop);
-      const delta = s.clock.getDelta();
+      timer.update();
+      const delta = timer.getDelta();
       s.displayObjects.forEach((o) => o.update(delta));
       s.marqueeObjects.forEach((o) => o.update(delta));
       controls.update();
@@ -163,6 +165,7 @@ export function KineticScene({
 
     return () => {
       cancelAnimationFrame(s.animId);
+      timer.dispose();
       window.removeEventListener('resize', onResize);
       s.displayObjects.forEach((o) => o.dispose());
       s.marqueeObjects.forEach((o) => o.dispose());

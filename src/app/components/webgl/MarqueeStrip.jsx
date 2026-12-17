@@ -1,13 +1,9 @@
 import * as THREE from 'three';
 
-// Preserved exactly from the original component
 class MeshMarqueeMaterial extends THREE.MeshBasicMaterial {
-  constructor(parameters = {}) {
+  constructor({ backfaceRepeatX = 1.0, ...parameters } = {}) {
     super(parameters);
-    this.setValues(parameters);
-    this.backfaceRepeatX = 1.0;
-    if (parameters.backfaceRepeatX !== undefined)
-      this.backfaceRepeatX = parameters.backfaceRepeatX;
+    this.backfaceRepeatX = backfaceRepeatX;
   }
 
   onBeforeCompile = (shader) => {
