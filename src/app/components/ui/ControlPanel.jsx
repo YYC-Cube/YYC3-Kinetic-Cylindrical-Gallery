@@ -10,7 +10,8 @@ export function ControlPanel({
   onResetToDefaults,
   animationSpeeds,
   onAnimationSpeedChange,
-  isLoading
+  isLoading,
+  cameraInfo
 }) {
   const [isOpen, setIsOpen] = React.useState(false);
 

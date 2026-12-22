@@ -1,5 +1,5 @@
 {
-  "name": "figma-make-app",
+  "name": "yyc3-kinetic-cylindrical-gallery",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -7,7 +7,8 @@
     "dev": "vite --config vite.figma.config.ts",
     "build": "vite build --config vite.figma.config.ts",
     "preview": "vite preview --config vite.figma.config.ts",
-    "format": "oxfmt"
+    "format": "oxfmt",
+    "test": "vitest run"
   },
   "dependencies": {
     "clsx": "*",
@@ -65,6 +66,8 @@
     "oxfmt": "^0.2.0",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0",
-    "vite": "^8.1.7"
-  }
+    "vite": "^8.1.7",
+    "vitest": "5.0.3"
+  },
+  "packageManager": "pnpm@10.27.0"
 }
