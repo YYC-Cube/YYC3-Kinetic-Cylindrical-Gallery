@@ -21,6 +21,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Kinetic Cylindrical Gallery 是一个基于原生 Three.js 的动态圆柱展示橱窗：主显示圆柱 + 环绕跑马灯条带，支持本地图片上传替换贴图、OrbitControls 相机漫游、网格/坐标轴辅助线与逐轴动画速度控制。React 19 + Vite 8 + Tailwind CSS 4，不使用 react-three-fiber。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
