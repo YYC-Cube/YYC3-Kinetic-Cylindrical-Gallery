@@ -25,6 +25,21 @@
 
 Kinetic Cylindrical Gallery 是一个基于原生 Three.js 的动态圆柱展示橱窗：主显示圆柱 + 环绕跑马灯条带，支持本地图片上传替换贴图、OrbitControls 相机漫游、网格/坐标轴辅助线与逐轴动画速度控制。React 19 + Vite 8 + Tailwind CSS 4，不使用 react-three-fiber。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **原生 Three.js 场景**（`src/app/components/webgl/`）：`KineticScene` 手动管理 WebGLRenderer 渲染循环，`DisplayCylinder` 与 `MarqueeStrip` 分别构建贴图圆柱与条带几何，含网格、坐标轴与三色灯光。
