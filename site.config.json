@@ -1,10 +1,15 @@
 {
-  "description": "This web application allows users to upload and edit images with stylish glassmorphism effects, enhancing visual appeal and user experience.",
+  "description": "支持图片上传与编辑的玻璃拟态动态画廊，呈现圆柱式视觉展示。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 动态圆柱画廊",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
