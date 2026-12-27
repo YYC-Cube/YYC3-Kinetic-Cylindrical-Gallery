@@ -69,7 +69,7 @@
     "sonner-2.0.3": "npm:sonner@2.0.3",
     "tailwind-merge": "*",
     "three": "*",
-    "tw-animate-css": "1.3.8",
+    "tw-animate-css": "1.5.0",
     "vaul-1.1.2": "npm:vaul@1.1.2"
   },
   "devDependencies": {
@@ -77,14 +77,14 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@vitejs/plugin-react": "^6.0.0",
-    "@vitest/coverage-v8": "5.0.3",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/coverage-v8": "5.1.2",
     "jsdom": "31.3.0",
-    "oxfmt": "^0.2.0",
+    "oxfmt": "^0.84.0",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0",
-    "vite": "^8.1.7",
-    "vitest": "5.0.3"
+    "vite": "^8.4.6",
+    "vitest": "5.1.2"
   },
   "packageManager": "pnpm@10.27.0"
 }
